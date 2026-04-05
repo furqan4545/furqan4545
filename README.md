@@ -1,11 +1,8 @@
 - 👋 Hi, I’m Furqan Ali
-- 👀 I work on the cutting-edge technologies and build interesting products.
-- 👀 On a mission to automate boring jobs in the world using technology and science. 
-- 🌱 Building things from scratch to production. 
-- 🌱 Can code in any language of the world.
-- 🌱 Always learning advanced state-of-the-art deep learning models and also expanding my scope in the world of entrepreneurship.  
-- 👀 Helped many startups in terms of building their product and scaling it up. 
-- 📫 Follow on linkedin to stay upto date regarding what we are upto next {https://www.linkedin.com/in/iamfurqanalii/}
+- 👀 I build interesting products.
+- 👀 Call me when something impossible needs to be pulled off... I am not interested in easy things at all. 
+- 👀 On a mission to automate boring jobs using technology, art and science.
+- 👀 v1 of me died yesterday, if you are watching this today, it's already v2. 
 - 👀 Wanna reach out? => DM on X.com (@iamfurqanalii)
 
 <!---
